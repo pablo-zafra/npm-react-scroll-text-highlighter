@@ -20,7 +20,8 @@
   ],
   "scripts": {
     "build": "tsc",
-    "clean": "rimraf dist"
+    "clean": "rimraf dist",
+    "prepublishOnly": "npm run build"
   },
   "peerDependencies": {
     "gsap": "^3.13.0",
