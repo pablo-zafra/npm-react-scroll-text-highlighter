@@ -3,21 +3,12 @@ import { useEffect, useRef } from "react";
 import gsap from "gsap";
 import ScrollTrigger from "gsap/ScrollTrigger";
 gsap.registerPlugin(ScrollTrigger);
+import { HighlightOptions } from "../types";
 
-export interface HighlightOptions {
-  textColor?: string;
-  highlightColor?: string;
-}
-
-export interface TextHighlightProps {
-  children: React.ReactNode;
-  textColor?: string;
-  highlightColor?: string;
-}
-
+// Cambia la firma a:
 export const useHighlight = (highlightOptions: HighlightOptions = {}) => {
   const elementRef = useRef<HTMLSpanElement | null>(null);
-  const { textColor, highlightColor } = highlightOptions;
+  const { textColor, highlightColor, start, end } = highlightOptions;
 
   useEffect(() => {
     const element = elementRef.current;
@@ -25,9 +16,13 @@ export const useHighlight = (highlightOptions: HighlightOptions = {}) => {
 
     const defaultTextColor = "#FFFFFF";
     const defaultHighlightColor = "#6D00C7";
+    const defaultStart = "bottom 98%";
+    const defaultEnd = "bottom 65%";
 
     const finalTextColor = textColor || defaultTextColor;
     const finalHighlightColor = highlightColor || defaultHighlightColor;
+    const finalStart = start || defaultStart;
+    const finalEnd = end || defaultEnd;
 
     if (!element.classList.contains("react-scroll-text-highlight")) {
       element.classList.add("react-scroll-text-highlight");
@@ -55,8 +50,8 @@ export const useHighlight = (highlightOptions: HighlightOptions = {}) => {
       ],
       scrollTrigger: {
         trigger: element,
-        start: "bottom 98%",
-        end: "bottom 65%",
+        start: finalStart,
+        end: finalEnd,
         scrub: true,
       },
     });

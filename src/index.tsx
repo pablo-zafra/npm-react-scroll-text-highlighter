@@ -51,10 +51,14 @@ const TextHighlight: React.FC<TextHighlightProps> = ({
   children,
   textColor,
   highlightColor,
+  start,
+  end,
 }) => {
   const highLightRef = useHighlight({
     textColor,
     highlightColor,
+    start,
+    end,
   });
 
   return (

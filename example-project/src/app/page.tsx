@@ -19,7 +19,7 @@ export default function Home() {
         quam. Vestibulum vel urna ac massa pellentesque feugiat vitae id nisi.
         Fusce in magna eget nulla malesuada condimentum rhoncus nec massa. Nunc
         dignissim libero id quam venenatis tristique commodo non massa.{" "}
-        <TextHighlight textColor="#FFFFFF" highlightColor="#6D00C7">
+        <TextHighlight textColor="white" highlightColor="purple">
           Important text
         </TextHighlight>{" "}
         Sed augue leo, luctus sed libero sed, auctor porta augue. Aenean semper
@@ -36,7 +36,7 @@ export default function Home() {
         feugiat ut, iaculis ut justo. Nullam sagittis orci in leo consequat,
         quis mattis purus rhoncus. Nullam at dolor commodo, sagittis lorem eu,
         consectetur lorem.{" "}
-        <TextHighlight textColor="#FBFF00" highlightColor="#CC00BB">
+        <TextHighlight textColor="black" highlightColor="white">
           This is important
         </TextHighlight>{" "}
         habitant morbi tristique senectus et netus et malesuada fames ac turpis
@@ -47,13 +47,21 @@ export default function Home() {
       </p>
       <p className="text-lg">
         Phasellus eros leo, porttitor eu tempus eget, consequat nec eros. Ut
-        lacinia arcu eget justo scelerisque elementum. Nulla facilisi. Nam
-        lobortis pellentesque massa, consectetur fermentum metus maximus eget.
-        Integer sodales dui eget felis tristique porta. Nulla facilisi. Proin
-        elementum, nibh vitae varius sodales, turpis ligula tincidunt velit, id
-        faucibus urna diam et ante. Nam mi ligula, gravida euismod condimentum
-        at, blandit vehicula eros. In a facilisis mauris. Etiam in eleifend
-        nisi.
+        lacinia arcu eget justo scelerisque elementum. You can also config{" "}
+        <TextHighlight
+          textColor="black"
+          highlightColor="yellow"
+          start="bottom 60%"
+          end="top 10%"
+        >
+          gsap start and end
+        </TextHighlight>{" "}
+        to delay the animation. Nulla facilisi. Nam lobortis pellentesque massa,
+        consectetur fermentum metus maximus eget. Integer sodales dui eget felis
+        tristique porta. Nulla facilisi. Proin elementum, nibh vitae varius
+        sodales, turpis ligula tincidunt velit, id faucibus urna diam et ante.
+        Nam mi ligula, gravida euismod condimentum at, blandit vehicula eros. In
+        a facilisis mauris. Etiam in eleifend nisi.
       </p>
       <p className="text-lg">
         Vivamus tincidunt feugiat varius. Nam nec orci felis. Integer nec tempus
