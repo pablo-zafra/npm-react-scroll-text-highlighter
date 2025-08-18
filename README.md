@@ -2,7 +2,7 @@
 
 A React component that creates a smooth text highlighting animation triggered by scroll position using GSAP.
 
-![Demo example](demo.gif)
+![Demo example](https://raw.githubusercontent.com/pablo-zafra/npm-react-scroll-text-highlighter/main/demo.gif)
 
 ## Installation
 

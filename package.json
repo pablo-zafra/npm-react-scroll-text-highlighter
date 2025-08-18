@@ -16,10 +16,6 @@
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
   "module": "dist/index.js",
-  "files": [
-    "dist",
-    "demo.gif"
-  ],
   "scripts": {
     "build": "tsc",
     "clean": "rimraf dist",
