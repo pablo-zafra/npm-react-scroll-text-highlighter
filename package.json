@@ -6,7 +6,8 @@
     "react",
     "gsap",
     "animation",
-    "highlighter",
+    "text-animation",
+    "highlight",
     "react-component",
     "scroll"
   ],
