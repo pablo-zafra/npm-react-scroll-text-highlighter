@@ -25,6 +25,7 @@ const styles = {
       width: var(--animate-width);
       padding-left: var(--animate-padding-X);
       padding-right: var(--animate-padding-X);
+      box-sizing: inherit;
       content: "";
       background-color: var(--highlight-color);
       border-radius: 100em;
