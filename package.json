@@ -1,6 +1,6 @@
 {
   "name": "react-scroll-text-highlighter",
-  "version": "0.0.5",
+  "version": "0.0.6",
   "description": "A simple functional component that animates a text highlight based on scroll position.",
   "keywords": [
     "react",
